@@ -1,4 +1,4 @@
-# Bağlantı raporu (2026-10-18)
+# Bağlantı raporu (2026-11-01)
 
 | Durum | Kayıt |
 |---|---|
