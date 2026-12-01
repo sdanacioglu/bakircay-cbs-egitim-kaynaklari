@@ -11,7 +11,7 @@ CBS, kartografya ve uzaktan algılama öğrenmek isteyenler için sürekli günc
 | Toplam kaynak | **30** |
 | Topluluk üyelerimizin kanalları | **2** |
 | Türkçe kaynak | **3** |
-| Son bağlantı kontrolü | 2026-11-01 |
+| Son bağlantı kontrolü | 2026-12-01 |
 
 **Veriyi indir:** [CSV](data/kaynaklar.csv) · [JSON](data/kaynaklar.json)
 
